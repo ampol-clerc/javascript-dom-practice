@@ -1,0 +1,98 @@
+/* SECTION 4 : EXPERIENCE */
+
+.experience-section {
+  padding-block: var(--section-padding-y);
+}
+
+.experience-container {
+  display: grid;
+  grid-template-columns: 5fr 6fr;
+  gap: var(--grid-gap);
+  align-items: start;
+}
+
+/* Right Column */
+.experience-right {
+  min-width: 0;
+}
+
+.experience-icon {
+  margin-bottom: 1.25rem;
+}
+
+.experience-subheading {
+  font-family: var(--font-display);
+  font-size: var(--text-subheading);
+  font-weight: 800;
+  margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+/* Experience Stack */
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2rem, 4vw, 3rem);
+  max-width: 65ch;
+}
+
+.experience-item {
+  border-top: 1px solid var(--border-color);
+  padding-top: 1.25rem;
+  min-width: 0;
+  transition: border-color 0.3s ease;
+}
+
+.experience-item:hover {
+  border-top-color: var(--accent-color);
+}
+
+.experience-header {
+  margin-bottom: 1rem;
+}
+
+.experience-role {
+  font-family: var(--font-display);
+  font-size: var(--text-body);
+  font-weight: 700;
+  color: var(--text-color);
+  margin-bottom: 0.35rem;
+}
+
+.experience-meta {
+  font-size: var(--text-sm);
+  color: color-mix(in srgb, var(--text-color) 65%, transparent);
+}
+
+/* Bullet List (Reused Pattern from Skills v1) */
+.experience-bullets {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+  max-width: 60ch;
+}
+
+.experience-bullet {
+  font-size: var(--text-body);
+  line-height: 1.75;
+  color: color-mix(in srgb, var(--text-color) 85%, transparent);
+}
+
+.experience-bullet + .experience-bullet {
+  margin-top: 0.75rem;
+}
+
+.experience-bullet::marker {
+  color: var(--accent-color);
+}
+
+/* RESPONSIVE EXPERIENCE */
+/* Mobile : Max 750px */
+@media (max-width: 750px) {
+  .experience-container {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-section .section-title {
+    font-size: 1.75rem;
+    margin-bottom: 1.5rem;
+  }
+}
