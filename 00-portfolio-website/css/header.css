@@ -1,7 +1,10 @@
 /* SECTION 0 : HEADER & NAVIGATION */
 
 .header {
-  position: relative;
+  /* position: relative; */
+  position: sticky;
+  top: 0;
+  z-index: 100;
   padding-block: clamp(1rem, 2vw, 1.5rem);
   background-color: var(--bg-color);
   border-bottom: 1px solid var(--border-color);
