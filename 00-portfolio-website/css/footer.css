@@ -2,7 +2,7 @@
 
 .footer {
   container-type: inline-size;
-  padding-block: calc(var(--section-padding-y) * 3) var(--grid-gap);
+  padding-block: calc(var(--section-padding-y) * 2) var(--grid-gap);
 }
 
 .footer-email {
@@ -20,4 +20,13 @@
 .footer-email:focus-visible {
   outline: 1px solid var(--accent-color);
   outline-offset: -1px;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem var(--grid-gap);
+  margin-block-start: var(--grid-gap);
+  font-size: var(--text-sm);
 }
